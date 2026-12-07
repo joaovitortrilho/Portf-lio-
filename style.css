@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #16110e; 
+    color: #ffffff;
+    padding: 0 8%; 
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.logo {
+    height: 40px;
+}
+
+.nav-links a {
+    color: #cccccc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links a:hover {
+    color: #d4a373;
+}
+
+.Principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 75vh;
+    gap: 40px;
+}
+
+.Subtitulo {
+    max-width: 550px;
+}
+
+.nome {
+    color: #d4a373;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: Georgia, serif; 
+    color: #d4a373; 
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.subtitulo {
+    color: #bbbbbb;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid #d4a373;
+    transition: 0.3s;
+}
+
+.B1 {
+    background-color: #d4a373;
+    color: #16110e;
+    font-weight: bold;
+}
+
+.B2 {
+    background-color: transparent;
+    color: #c1b777;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+.pc {
+    max-width: 450px;
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+.qualidades {
+    padding: 40px 0;
+    border-top: 1px solid #2b221c;
+}
+
+.qualidades h2 {
+    color: #d4a373;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.qualidades p {
+    color: #cccccc;
+    letter-spacing: 2px;
+}
+
+
+.contato {
+    padding: 50px 0;
+    border-top: 1px solid #2b221c;
+    max-width: 500px;
+}
+
+.contato h2 {
+    font-family: Georgia, serif;
+    color: #d4a373;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.descricao-contato {
+    color: #bbbbbb;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+
+.campo-de-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    color: #d4a373;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+input,
+textarea {
+    background-color: #1f1814;
+    border: 1px solid #3a2e26;
+    color: #ffffff;
+    padding: 12px;
+    font-size: 14px;
+}
+
+
+.botoes-form {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn-primario {
+    background-color: #d4a373;
+    color: #16110e;
+    border: 1px solid #d4a373;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #d4a373;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+
+footer {
+    padding: 25px 0;
+    text-align: center;
+    color: #777777;
+    font-size: 14px;
+}
+
